@@ -1,0 +1,69 @@
+0 HEAD
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 SOUR FAMILY_ATLAS_OSS
+2 NAME Family Atlas Open Source Sample
+1 DATE 2026-12-28
+0 @I1@ INDI
+1 NAME Clara Evelyn /Mercer/
+1 SEX F
+1 BIRT
+2 DATE 1994
+2 PLAC Burlington, Chittenden County, Vermont, USA
+1 OCCU Architectural Restorer
+1 FAMC @F1@
+0 @I2@ INDI
+1 NAME Thomas Graham /Mercer/
+1 SEX M
+1 BIRT
+2 DATE 1964
+2 PLAC Barre, Washington County, Vermont, USA
+1 OCCU Civil Engineer
+1 FAMS @F1@
+1 FAMC @F2@
+0 @I3@ INDI
+1 NAME Elena /Moretti/
+1 SEX F
+1 BIRT
+2 DATE 1966
+2 PLAC Barre, Washington County, Vermont, USA
+1 OCCU Pediatric Nurse
+1 FAMS @F1@
+0 @I4@ INDI
+1 NAME Arthur Callum /Mercer/
+1 SEX M
+1 BIRT
+2 DATE 14 Apr 1934
+2 PLAC Pittsburgh, Allegheny County, Pennsylvania, USA
+1 DEAT
+2 DATE 2 Nov 2018
+2 PLAC Barre, Washington County, Vermont, USA
+1 OCCU Structural Drafter
+1 FAMS @F2@
+1 FAMC @F3@
+0 @I5@ INDI
+1 NAME Graham /Mercer/
+1 SEX M
+1 BIRT
+2 DATE 12 Nov 1899
+2 PLAC Stirling, Stirlingshire, Scotland
+1 DEAT
+2 DATE 4 May 1971
+2 PLAC Pittsburgh, Allegheny County, Pennsylvania, USA
+1 OCCU Iron Patternmaker
+1 FAMS @F3@
+0 @F1@ FAM
+1 HUSB @I2@
+1 WIFE @I3@
+1 MARR
+2 DATE 1990
+1 CHIL @I1@
+0 @F2@ FAM
+1 HUSB @I4@
+1 CHIL @I2@
+0 @F3@ FAM
+1 HUSB @I5@
+1 CHIL @I4@
+0 TRLR

@@ -1,0 +1,31 @@
+{
+  "name": "family-atlas-oss",
+  "version": "1.0.0",
+  "license": "AGPL-3.0-only",
+  "description": "Open-source self-hostable Family Atlas, GEDCOM privacy auditor, offline Cold Storage HTML exporter, and Web Crypto decryptor.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "audit:pii": "node scripts/pii-audit.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.487.0",
+    "next": "^15.3.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "^15.3.0",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,9 @@
+services:
+  family-atlas:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - NEXT_PUBLIC_APP_NAME=Family Atlas (Self-Hosted)
+    restart: unless-stopped
